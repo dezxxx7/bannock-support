@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BANNOCK Support</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#f3f6fb;
+ color:#172943;
+}
+header{
+ background:#10213d;
+ color:white;
+ padding:22px 7%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+}
+.logo{font-size:25px;font-weight:bold}
+.logo small{display:block;font-size:11px;letter-spacing:3px}
+nav a{color:white;text-decoration:none;margin-left:16px;font-size:13px}
+main{max-width:850px;margin:55px auto;padding:20px}
+.hero{text-align:center;margin-bottom:35px}
+.hero h1{font-size:32px}
+.card{
+ background:white;padding:28px;
+ border-radius:14px;margin-bottom:22px;
+ box-shadow:0 5px 25px #142c4810;
+}
+input{
+ width:100%;padding:14px;
+ border:1px solid #d6deea;
+ border-radius:7px;margin:12px 0;
+ font-size:15px;
+}
+button{
+ width:100%;background:#10213d;color:white;
+ border:0;padding:15px;border-radius:7px;
+ font-size:15px;cursor:pointer;
+}
+.result{
+ display:none;margin-top:20px;padding:18px;
+ background:#eef3fa;border-radius:8px;
+}
+.status{font-weight:bold;color:#244f87}
+.small{color:#718096;font-size:13px}
+footer{text-align:center;padding:30px;color:#68778d;font-size:13px}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">BANNOCK<small>SUPPORT</small></div>
+ <nav><a href="#lookup">Transaction Support</a></nav>
+</header>
+
+<main>
+ <section class="hero">
+  <h1>Welcome to BANNOCK Support</h1>
+  <p>Transaction information and customer assistance.</p>
+ </section>
+
+ <section class="card" id="lookup">
+  <h2>Check Transaction Status</h2>
+  <p>Enter a demonstration reference number below.</p>
+  <input id="reference" placeholder="Enter transaction reference">
+  <button onclick="checkTransaction()">Check Status</button>
+  <div class="result" id="result" aria-live="polite"></div>
+  <p class="small">This portal currently uses fictional demonstration records.</p>
+ </section>
+
+ <section class="card">
+  <h2>Customer Assistance</h2>
+  <p>For questions about your records, contact our support team.</p>
+  <p>Email: Support contact coming soon.</p>
+  <p>Website: bannock.support</p>
+ </section>
+</main>
+
+<footer>
+ © 2026 BANNOCK Support.
+ Independent demonstration website.
+ Not a bank or government agency.
+</footer>
+
+<script>
+const records={
+ "BNK-DEMO-1001":{
+  status:"Pending",
+  amount:"$250.00",
+  date:"December 1, 2026"
+ },
+ "BNK-DEMO-1002":{
+  status:"On Hold",
+  amount:"$500.00",
+  date:"December 1, 2026"
+ },
+ "BNK-DEMO-1003":{
+  status:"Completed",
+  amount:"$120.00",
+  date:"December 1, 2026"
+ }
+};
+
+function checkTransaction(){
+ const ref=document.getElementById("reference")
+ .value.trim().toUpperCase();
+ const result=document.getElementById("result");
+ result.style.display="block";
+
+ if(!Object.hasOwn(records,ref)){
+  result.textContent="Demo reference not found.";
+  return;
+ }
+
+ const item=records[ref];
+ result.replaceChildren();
+
+ const heading=document.createElement("h3");
+ heading.textContent="Sample Transaction Record";
+ result.append(heading);
+
+ [
+  ["Reference",ref],
+  ["Status",item.status],
+  ["Amount",item.amount],
+  ["Date",item.date]
+ ].forEach(([label,value])=>{
+  const p=document.createElement("p");
+  p.textContent=label+": "+value;
+  result.append(p);
+ });
+
+ const note=document.createElement("p");
+ note.textContent="Fictional demonstration data only.";
+ result.append(note);
+}
+</script>
+</body>
+</html>
