@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BANNOCK Support</title>
+<style>
+body {
+  margin:0;
+  font-family:Arial,sans-serif;
+  background:#f3f6fb;
+  color:#172943;
+}
+header {
+  background:#10213d;
+  color:white;
+  padding:25px;
+  font-size:24px;
+  font-weight:bold;
+}
+header small {
+  display:block;
+  font-size:11px;
+  letter-spacing:3px;
+}
+main {
+  max-width:700px;
+  margin:45px auto;
+  padding:20px;
+}
+.card {
+  background:white;
+  padding:25px;
+  border-radius:12px;
+  margin-bottom:20px;
+}
+input {
+  width:100%;
+  padding:14px;
+  box-sizing:border-box;
+  border:1px solid #ccc;
+  border-radius:6px;
+  margin:12px 0;
+}
+button {
+  width:100%;
+  padding:15px;
+  background:#10213d;
+  color:white;
+  border:0;
+  border-radius:6px;
+}
+#result {
+  margin-top:20px;
+}
+footer {
+  text-align:center;
+  padding:25px;
+  font-size:12px;
+  color:#667;
+}
+</style>
+</head>
+<body>
+
+<header>
+BANNOCK
+<small>SUPPORT</small>
+</header>
+
+<main>
+<section class="card">
+<h1>Welcome to BANNOCK Support</h1>
+<p>Independent customer support demonstration.</p>
+</section>
+
+<section class="card">
+<h2>Transaction Status Lookup</h2>
+<p>Enter a sample demonstration reference.</p>
+
+<input id="reference"
+placeholder="Transaction reference">
+
+<button onclick="checkStatus()">
+Check Status
+</button>
+
+<div id="result"></div>
+</section>
+
+<section class="card">
+<h2>Customer Assistance</h2>
+<p>Our support contact information will be available here.</p>
+<p>Email: Coming soon</p>
+</section>
+</main>
+
+<footer>
+© 2026 BANNOCK Support.
+Independent demonstration, not a bank or government agency.
+All transaction records are fictional.
+</footer>
+
+<script>
+const records = {
+ "BNK-DEMO-1001":"Pending",
+ "BNK-DEMO-1002":"On Hold",
+ "BNK-DEMO-1003":"Completed"
+};
+
+function checkStatus() {
+ const ref = document.getElementById("reference")
+ .value.trim().toUpperCase();
+
+ const result = document.getElementById("result");
+
+ if(records[ref]) {
+   result.textContent =
+   "Sample transaction status: " + records[ref];
+ } else {
+   result.textContent = "Demo reference not found.";
+ }
+}
+</script>
+
+</body>
+</html>
