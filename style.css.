@@ -1,9 +1,35 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body {
-    background-color: lightblue;
     font-family: Arial, sans-serif;
+    background-color: #f4f6fb;
+    color: #222;
+}
+
+header {
+    background-color: #6c63ff;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+main {
+    padding: 40px 20px;
+    text-align: center;
 }
 
 h1 {
-    color: darkblue;
-    text-align: center;
+    font-size: 36px;
+    margin-bottom: 15px;
 }
+
+p {
+    font-size: 18px;
+    color: #555;
+}
+
