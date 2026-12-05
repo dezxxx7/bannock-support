@@ -5,31 +5,147 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     font-family: Arial, sans-serif;
-    background-color: #f4f6fb;
-    color: #222;
+    background: white;
+    color: #29213d;
+    line-height: 1.6;
 }
 
+/* NAVIGATION */
 header {
-    background-color: #6c63ff;
+    background: white;
+    padding: 20px 8%;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #7045d6;
+    font-size: 25px;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #29213d;
+    font-weight: bold;
+}
+
+/* HERO */
+.hero {
+    background: #f4f0ff;
+    padding: 110px 8%;
+    text-align: center;
+}
+
+.hero p:first-child {
+    color: #7045d6;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    color: #291b50;
+    font-size: 48px;
+    margin: 20px 0;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #7045d6;
     color: white;
-    padding: 30px;
+    padding: 14px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #5330a9;
+}
+
+/* ABOUT */
+.about {
+    padding: 80px 8%;
     text-align: center;
 }
 
-main {
-    padding: 40px 20px;
+/* SERVICES */
+.services {
+    padding: 80px 8%;
+    background: #faf9ff;
     text-align: center;
 }
 
-h1 {
-    font-size: 36px;
-    margin-bottom: 15px;
+.service-container {
+    display: flex;
+    gap: 25px;
+    margin-top: 35px;
 }
 
-p {
-    font-size: 18px;
-    color: #555;
+.service-card {
+    background: white;
+    padding: 35px 20px;
+    border-radius: 12px;
+    flex: 1;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
 }
 
+.service-card h3 {
+    color: #7045d6;
+    margin-bottom: 12px;
+}
+
+/* CONTACT */
+.contact {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+/* FOOTER */
+footer {
+    background: #291b50;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* MOBILE DESIGN */
+@media (max-width: 650px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .service-container {
+        flex-direction: column;
+    }
+}
