@@ -1,132 +1,89 @@
+
 <!DOCTYPE html>
-<html>
-  <head>
-    <title>My Website</title>
-    <link rel="stylesheet" href="style.css">
-  </head>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>BANNOCK Support</title>
-<style>
-body {
-  margin:0;
-  font-family:Arial,sans-serif;
-  background:#f3f6fb;
-  color:#172943;
-}
-header {
-  background:#10213d;
-  color:white;
-  padding:25px;
-  font-size:24px;
-  font-weight:bold;
-}
-header small {
-  display:block;
-  font-size:11px;
-  letter-spacing:3px;
-}
-main {
-  max-width:700px;
-  margin:45px auto;
-  padding:20px;
-}
-.card {
-  background:white;
-  padding:25px;
-  border-radius:12px;
-  margin-bottom:20px;
-}
-input {
-  width:100%;
-  padding:14px;
-  box-sizing:border-box;
-  border:1px solid #ccc;
-  border-radius:6px;
-  margin:12px 0;
-}
-button {
-  width:100%;
-  padding:15px;
-  background:#10213d;
-  color:white;
-  border:0;
-  border-radius:6px;
-}
-#result {
-  margin-top:20px;
-}
-footer {
-  text-align:center;
-  padding:25px;
-  font-size:12px;
-  color:#667;
-}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Professional Website</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-<header>
-BANNOCK
-<small>SUPPORT</small>
-</header>
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">MY BRAND</h2>
 
-<main>
-<section class="card">
-<h1>Welcome to BANNOCK Support</h1>
-<p>Independent customer support demonstration.</p>
-</section>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-<section class="card">
-<h2>Transaction Status Lookup</h2>
-<p>Enter a sample demonstration reference.</p>
+    <!-- Welcome Section -->
+    <section class="hero" id="home">
+        <p>WELCOME TO OUR WEBSITE</p>
 
-<input id="reference"
-placeholder="Transaction reference">
+        <h1>Build Something Amazing.</h1>
 
-<button onclick="checkStatus()">
-Check Status
-</button>
+        <p>
+            We bring your ideas to life with creativity,
+            innovation and professional solutions.
+        </p>
 
-<div id="result"></div>
-</section>
+        <a href="#about" class="btn">Get Started</a>
+    </section>
 
-<section class="card">
-<h2>Customer Assistance</h2>
-<p>Our support contact information will be available here.</p>
-<p>Email: Coming soon</p>
-</section>
-</main>
+    <!-- About Section -->
+    <section class="about" id="about">
+        <h2>About Us</h2>
 
-<footer>
-© 2026 BANNOCK Support.
-Independent demonstration, not a bank or government agency.
-All transaction records are fictional.
-</footer>
+        <p>
+            We are passionate about creating amazing
+            experiences and delivering quality solutions.
+        </p>
+    </section>
 
-<script>
-const records = {
- "BNK-DEMO-1001":"Pending",
- "BNK-DEMO-1002":"On Hold",
- "BNK-DEMO-1003":"Completed"
-};
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <h2>Our Services</h2>
 
-function checkStatus() {
- const ref = document.getElementById("reference")
- .value.trim().toUpperCase();
+        <div class="service-container">
 
- const result = document.getElementById("result");
+            <div class="service-card">
+                <h3>Web Design</h3>
+                <p>Beautiful and modern website designs.</p>
+            </div>
 
- if(records[ref]) {
-   result.textContent =
-   "Sample transaction status: " + records[ref];
- } else {
-   result.textContent = "Demo reference not found.";
- }
-}
-</script>
+            <div class="service-card">
+                <h3>Development</h3>
+                <p>Professional websites that work smoothly.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>Creative Solutions</h3>
+                <p>Fresh ideas to help your business grow.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+        <p>We would love to hear from you.</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Copyright 2026 My Brand. All rights reserved.</p>
+    </footer>
 
 </body>
 </html>
