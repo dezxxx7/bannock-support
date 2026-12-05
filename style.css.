@@ -1,4 +1,3 @@
-
 * {
     margin: 0;
     padding: 0;
@@ -147,5 +146,43 @@ footer {
 
     .service-container {
         flex-direction: column;
-    }
+   /* BANNOCK SUPPORT BRANDING */
+
+.logo {
+    color: #7045d6;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.hero-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.welcome {
+    color: #7045d6;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    font-weight: 800;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+    color: #716a80;
+    font-size: 17px;
+}
+
+.service-card {
+    transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+}
 }
